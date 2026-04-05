@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139622182329",
+    "project_id": "agrospray-ai",
+    "storage_bucket": "agrospray-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139622182329:android:a1d48ba091b81f37399a68",
+        "android_client_info": {
+          "package_name": "com.aswath.agrosprayai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXi-2QHLoGFSgvZA4whA-P4cdMj81szTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
